@@ -52,3 +52,6 @@ disable = true
 
 [privacy.youtube]
 disable = true
+
+[search]
+  enable = true
